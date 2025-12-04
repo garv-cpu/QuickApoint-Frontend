@@ -1,0 +1,1 @@
+export const API_BASE = "https://quickapoint-backend.onrender.com";
